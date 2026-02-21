@@ -1,0 +1,1 @@
+# shradskart_django
